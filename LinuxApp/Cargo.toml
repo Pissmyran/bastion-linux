@@ -36,7 +36,7 @@ adw = { version = "0.9.2", package = "libadwaita", features = ["v1_5"] }
 russh = { version = "0.66.1", default-features = false, features = ["flate2", "aws-lc-rs"] }
 tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "net", "io-util", "time", "fs"] }
 serde = { version = "1.0.229", features = ["derive"] }
-serde_json = "1.0.154"
+serde_json = "1.0.156"
 uuid = { version = "1.29.3", features = ["v4", "serde"] }
 dirs = "7"
 async-channel = "2.5.0"
