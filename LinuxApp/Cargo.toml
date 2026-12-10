@@ -56,7 +56,7 @@ reqwest = { version = "0.13.5", default-features = false, features = ["rustls", 
 tar = "0.4.46"
 flate2 = "1.1.11"
 quick-xml = "0.42"
-chrono = { version = "0.4.45", default-features = false, features = ["clock"] }
+chrono = { version = "0.4.46", default-features = false, features = ["clock"] }
 libc = "0.2.191"
 # Syntax highlighting i SFTP-editorn. Inga versionsfeatures (`v5_10`,
 # `v5_12` …) — de kräver ett nyare GtkSourceView än den äldsta distro vi
