@@ -57,7 +57,7 @@ tar = "0.4.47"
 flate2 = "1.1.11"
 quick-xml = "0.42"
 chrono = { version = "0.4.46", default-features = false, features = ["clock"] }
-libc = "0.2.191"
+libc = "0.2.192"
 # Syntax highlighting i SFTP-editorn. Inga versionsfeatures (`v5_10`,
 # `v5_12` …) — de kräver ett nyare GtkSourceView än den äldsta distro vi
 # paketerar för kan ha, och inget vi använder behöver dem. Basnivån räcker.
