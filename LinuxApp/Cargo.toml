@@ -40,7 +40,7 @@ serde_json = "1.0.157"
 uuid = { version = "1.30.0", features = ["v4", "serde"] }
 dirs = "7"
 async-channel = "2.5.0"
-async-trait = "0.1.92"
+async-trait = "0.1.94"
 vte = { version = "0.10", package = "vte4" }
 russh-sftp = "4.0.0"
 pbkdf2 = { version = "0.13.0", default-features = false, features = ["hmac"] }
